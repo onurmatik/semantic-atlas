@@ -1,0 +1,16 @@
+boto3
+celery[redis]
+django
+django-ninja
+django-storages
+gunicorn
+httpx
+markdown
+openai
+pgvector
+pydantic
+psycopg2-binary
+python-dotenv
+python-slugify
+jsonschema
+uvicorn[standard]
